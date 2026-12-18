@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Street Food DZ — Street food algérienne à Alger</title>
+<meta name="description" content="Burger grillé, pizza au fromage, tacos épicé, poulet frit : le menu de Street Food DZ à Alger. Prix, horaires et contact.">
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23000'/%3E%3Crect x='3' y='3' width='26' height='26' fill='none' stroke='%23F2B705' stroke-width='4'/%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Street Food DZ">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Street Food DZ — Street food algérienne à Alger">
+<meta property="og:description" content="Burger grillé, pizza au fromage, tacos épicé, poulet frit : le menu de Street Food DZ à Alger. Prix, horaires et contact.">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Street Food DZ — Street food algérienne à Alger">
+<meta name="twitter:description" content="Burger grillé, pizza au fromage, tacos épicé, poulet frit : le menu de Street Food DZ à Alger. Prix, horaires et contact.">
+<!-- ✏️ SEO : quand le site aura un domaine et une photo, décommenter et compléter ces deux lignes (voir README.md)
+<meta property="og:url" content="https://exemple.com/">
+<meta property="og:image" content="https://exemple.com/og-image.jpg">
+-->
+<script>try{if((localStorage.getItem('sfdz-lang')||'fr')==='ar'){document.documentElement.lang='ar';document.documentElement.dir='rtl'}}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@800;900&family=Cairo:wght@400;600;900&family=Newsreader:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#000;--ink:#ECE6D6;--dim:#8d887b;--acc:#F2B705;--line:#ECE6D6;--disp:"Big Shoulders Display","Cairo","Arial Narrow",Impact,sans-serif;--body:"Newsreader","Cairo",Georgia,serif;color-scheme:dark}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:1.1rem;line-height:1.55}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+.wrap{max-width:1280px;margin:0 auto;padding:0 clamp(14px,3vw,32px)}
+header{border-bottom:4px solid var(--line)}
+header .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-top:14px;padding-bottom:14px;font-family:var(--disp);font-weight:800;font-size:1.3rem;letter-spacing:.04em}
+nav{display:flex;gap:22px}nav a{text-decoration:none}nav a:hover{color:var(--acc)}
+.lang{display:flex;align-items:center;gap:6px;border-inline-start:2px solid var(--line);padding-inline-start:12px}
+.lang-btn{background:none;border:0;color:var(--ink);font-family:var(--disp);font-weight:900;font-size:1.15rem;line-height:1;letter-spacing:.04em;padding:6px 4px;cursor:pointer}
+.lang-btn:hover{color:var(--acc)}
+.lang-btn.is-on{color:var(--acc)}
+.lang-btn[data-lang="ar"]{font-family:"Cairo",var(--disp);font-size:1.2rem;letter-spacing:0}
+h1{margin:0;font-family:var(--disp);font-weight:900;line-height:.82;letter-spacing:-.015em;font-size:clamp(5.2rem,23vw,21rem);text-transform:uppercase}
+h1 span{display:block;overflow:hidden}
+h1 span i{display:block;font-style:normal;animation:up .9s cubic-bezier(.2,.8,.2,1) both}
+h1 span:nth-child(2) i{animation-delay:.12s;color:var(--acc)}
+@keyframes up{from{transform:translateY(105%)}to{transform:none}}
+.hero{padding-top:28px}
+.hero-foot{display:grid;grid-template-columns:2fr 1fr;border-top:4px solid var(--line);margin-top:26px}
+.hero-foot p{margin:0;padding-block:22px;padding-inline:0 22px;font-size:1.35rem;max-width:34ch}
+.hero-foot .cta{border-inline-start:4px solid var(--line);display:flex}
+.btn{display:flex;align-items:center;justify-content:center;width:100%;background:var(--acc);color:#000;text-decoration:none;font-family:var(--disp);font-weight:900;font-size:2.2rem;text-transform:uppercase;padding:18px;text-align:center;border:0;cursor:pointer}
+.btn:hover{background:var(--ink)}
+section{border-top:4px solid var(--line)}
+h2{margin:0;font-family:var(--disp);font-weight:900;text-transform:uppercase;line-height:.85;font-size:clamp(3.4rem,10vw,8rem)}
+.stage3d{position:relative;height:clamp(340px,62vh,560px);overflow:hidden;perspective:1100px;cursor:grab;touch-action:pan-y;user-select:none;-webkit-user-select:none;background:repeating-linear-gradient(90deg,transparent 0 119px,#1a1a1a 119px 120px)}
+.stage3d.drag{cursor:grabbing}
+.tilt{position:absolute;left:50%;top:50%;width:0;height:0;transform-style:preserve-3d;transform:rotateX(-14deg)}
+.ring{position:absolute;left:0;top:0;width:0;height:0;transform-style:preserve-3d}
+.panel{position:absolute;display:flex;align-items:center;justify-content:center;font-family:var(--disp);font-weight:900;text-transform:uppercase;line-height:.85;border:4px solid var(--ink);backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.panel.y{background:var(--acc);color:#000;border-color:var(--acc)}
+.panel.o{background:#000;color:var(--ink)}
+.hint{position:absolute;inset-inline-start:clamp(14px,3vw,32px);bottom:14px;margin:0;color:var(--dim);font-size:.95rem;pointer-events:none}
+.sec-head{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:end;padding:36px 0 30px}
+.sec-head p{margin:0;color:var(--dim);max-width:40ch;justify-self:end}
+.menu{border-top:2px solid var(--line)}
+.row{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1.6fr) auto;gap:20px;align-items:baseline;padding:20px 0;border-bottom:2px solid var(--line)}
+.row:hover{background:var(--acc);color:#000}.row:hover .d{color:#000}
+.row h3{margin:0;font-family:var(--disp);font-weight:900;text-transform:uppercase;font-size:clamp(2rem,5vw,3.6rem);line-height:.9}
+.row .d{color:var(--dim);margin:0}
+.row .p{font-family:var(--disp);font-weight:900;font-size:clamp(1.8rem,4vw,3rem);white-space:nowrap}
+.row .p small{font-size:.5em;font-weight:800}
+.manifest{display:grid;grid-template-columns:1fr 1fr}
+.manifest>div{padding:40px 0}
+.manifest>div:first-child{padding-inline-end:28px;border-inline-end:4px solid var(--line)}
+.manifest>div:last-child{padding-inline-start:28px}
+.manifest h2{font-size:clamp(3rem,8vw,6.4rem)}
+.manifest p{margin:0 0 1em;max-width:46ch}
+.manifest p:first-child{font-style:italic;font-size:1.5rem;line-height:1.35}
+.info{display:grid;grid-template-columns:repeat(3,1fr)}
+.info>div{padding-block:34px 40px;padding-inline:22px;border-inline-end:4px solid var(--line)}
+.info>div:first-child{padding-inline-start:0}.info>div:last-child{border-inline-end:0}
+.info h3{margin:0 0 12px;font-family:var(--disp);font-weight:900;text-transform:uppercase;font-size:2.4rem;line-height:.9;color:var(--acc)}
+.info p{margin:0 0 .4em}
+.t{display:flex;justify-content:space-between;gap:12px;border-bottom:1px solid #444;padding:4px 0}
+footer{border-top:4px solid var(--line)}
+footer .wrap{overflow:hidden;padding-top:18px;padding-bottom:18px}
+.big{font-family:var(--disp);font-weight:900;text-transform:uppercase;line-height:.8;font-size:clamp(3.4rem,15.5vw,14rem);white-space:nowrap}
+.small{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:14px;color:var(--dim);font-size:.95rem}
+/* ── Ajouts « vitrine » : boutons d'appel / WhatsApp (même langage graphique) ── */
+.actions{display:grid;gap:10px;margin-top:14px;grid-auto-rows:1fr}
+.actions .btn{font-size:1.8rem;padding:12px;min-height:56px}
+.btn.alt{background:transparent;color:var(--ink);border:4px solid var(--line)}
+.btn.alt:hover{background:var(--ink);color:#000;border-color:var(--ink)}
+/* ── Boutons désactivés (version démo) : apparence identique, sans effet de survol ── */
+.btn[aria-disabled="true"]{cursor:default}
+.btn[aria-disabled="true"]:hover{background:var(--acc);color:#000}
+.btn.alt[aria-disabled="true"]:hover{background:transparent;color:var(--ink);border-color:var(--line)}
+.todo{margin:10px 0 0;color:var(--dim);font-size:.95rem}
+/* ── Photos des plats : vignette carrée au-dessus du nom, dans la colonne du titre ── */
+.dish{min-width:0}
+.ph{display:block;width:min(100%,240px);height:auto;aspect-ratio:1/1;object-fit:cover;border:2px solid var(--line);margin:0 0 14px}
+/* ── Arabe (RTL) : interlignes et italique adaptés à la calligraphie arabe ── */
+[dir="rtl"] h2,[dir="rtl"] .row h3,[dir="rtl"] .info h3,[dir="rtl"] .manifest h2{line-height:1.18}
+[dir="rtl"] nav{letter-spacing:normal}
+[dir="rtl"] .manifest p:first-child{font-style:normal}
+@media (max-width:760px){
+header .wrap{flex-wrap:wrap;row-gap:6px}
+nav{width:100%;justify-content:space-between;gap:12px;font-size:1.1rem}
+.lang{padding-inline-start:10px;gap:4px}
+.lang-btn{font-size:1.05rem;padding:6px 2px}
+.hero-foot,.sec-head,.manifest,.info{grid-template-columns:1fr}
+.hero-foot .cta{border-inline-start:0;border-top:4px solid var(--line)}
+.sec-head p{justify-self:start}
+.row{grid-template-columns:1fr auto}
+.row .d{grid-column:1/3;grid-row:2}
+.manifest>div:first-child{border-inline-end:0;padding-inline-end:0;border-bottom:4px solid var(--line)}
+.manifest>div:last-child{padding-inline-start:0}
+.info>div{border-inline-end:0;border-bottom:4px solid var(--line);padding-inline-start:0}
+.info>div:last-child{border-bottom:0}
+}
+@media (prefers-reduced-motion:reduce){h1 span i{animation:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<!-- ═══════════════════════════════════════════════════════════════════════
+     MODE D'EMPLOI RAPIDE — tout se personnalise dans ce seul fichier
+     • Nom du restaurant ..... <title>, og:title, <header>, <h1> (2 lignes), footer
+     • Téléphone + WhatsApp ... bloc « ✏️ CONFIGURATION » (var SFDZ_PHONE) après « Commander »
+     • Adresse ............... section « Adresse »
+     • Horaires .............. section « Horaires »
+     • Menu et prix .......... section « Le menu » (une ligne = un plat)
+     • Photos des plats ...... fichiers JPG à la racine — voir « Photos » juste au-dessus du menu
+     • Arabe ................. chaque texte a son data-ar="..." juste à côté
+     Guide détaillé, exemples et checklist : README.md
+     ═══════════════════════════════════════════════════════════════════════ -->
+
+<!-- ✏️ NOM — apparaît ici, dans le <h1> plus bas, dans le footer et dans le <head> -->
+<header><div class="wrap"><div>Street Food DZ</div><nav aria-label="Navigation"><a href="#menu" data-ar="القائمة">Menu</a><a href="#lieu" data-ar="المكان">Le lieu</a><a href="#infos" data-ar="معلومات">Infos</a>
+<!-- ✏️ LANGUE — interrupteur FR / AR (mémorisé par le navigateur) -->
+<div class="lang" role="group" aria-label="Langue">
+<button type="button" class="lang-btn is-on" data-lang="fr" aria-pressed="true">FR</button>
+<button type="button" class="lang-btn" data-lang="ar" aria-pressed="false">ع</button>
+</div></nav></div></header>
+<main>
+<div class="wrap hero">
+<!-- ✏️ NOM — une ligne par mot, <i> anime chaque ligne -->
+<h1 aria-label="Street Food DZ"><span><i>Street</i></span><span><i>Food DZ</i></span></h1>
+<div class="hero-foot">
+<p data-ar="المأكولات الشعبية الجزائرية، تُقدَّم ساخنة وبلا تكلّف. خبز، ونار، وهريسة.">La cuisine de rue algérienne, servie chaude, sans chichi. Du pain, du feu, de la harissa.</p>
+<div class="cta"><a class="btn" href="#infos" data-ar="اطلب الآن">Commander</a></div>
+</div>
+</div>
+<section aria-label="Anneau 3D Street Food DZ"><div class="stage3d" id="stage"><div class="tilt"><div class="ring" id="ring"></div></div><p class="hint" data-ar="اسحب للتدوير">Fais glisser pour tourner</p></div></section>
+<!-- ✏️ MENU — pour ajouter un plat, copier une ligne .row et modifier nom / description / prix -->
+<!-- ✏️ PHOTOS — 4 plats ont une photo : …jpg (1024×1024). Pour en ajouter une, copier le bloc
+     <div class="dish"><img class="ph" src="mon-plat.jpg" alt="" width="1024" height="1024" loading="lazy" decoding="async"><h3 …>…</h3></div>
+     et déposer le fichier à la racine. Sans photo, laisser simplement <h3>…</h3> (mise en page inchangée). -->
+<section id="menu"><div class="wrap">
+<div class="sec-head"><h2 data-ar="القائمة">Le menu</h2><p data-ar="كل شيء يُحضَّر عند الطلب. الأسعار بالدينار الجزائري، دون مشروب.">Tout est fait à la commande. Prix en dinars algériens, boisson non comprise.</p></div>
+<div class="menu">
+<div class="row"><div class="dish"><img class="ph" src="burger-grille.jpg" alt="" width="1024" height="1024" loading="lazy" decoding="async"><h3 data-ar="برغر مشوي">Burger grillé</h3></div><p class="d" data-ar="لحم مشوي على النار، شيدر ذائب، بصل، مخلل، وصلصة البيت.">Steak grillé au feu, cheddar fondu, oignons, cornichons et sauce maison.</p><div class="p">500 <small data-ar="دج">DA</small></div></div>
+<div class="row"><div class="dish"><img class="ph" src="pizza-fromage.jpg" alt="" width="1024" height="1024" loading="lazy" decoding="async"><h3 data-ar="بيتزا بالجبن">Pizza au fromage</h3></div><p class="d" data-ar="عجينة رقيقة، صلصة طماطم، وخليط أجبان مأخوذة في الفرن.">Pâte fine, sauce tomate, mélange de fromages gratinés au four.</p><div class="p">600 <small data-ar="دج">DA</small></div></div>
+<div class="row"><div class="dish"><img class="ph" src="tacos-epice.jpg" alt="" width="1024" height="1024" loading="lazy" decoding="async"><h3 data-ar="تاكوس حار">Tacos épicé</h3></div><p class="d" data-ar="تورتيا مضغوطة، دجاج متبّل، جبن، وصلصة هريسة حارّة.">Tortilla pressée, poulet mariné, fromage et sauce harissa bien piquante.</p><div class="p">600 <small data-ar="دج">DA</small></div></div>
+<div class="row"><div class="dish"><img class="ph" src="poulet-frit.jpg" alt="" width="1024" height="1024" loading="lazy" decoding="async"><h3 data-ar="دجاج مقلي مع بطاطا">Poulet frit et frites</h3></div><p class="d" data-ar="قطع دجاج مقرمشة مع حصة كبيرة من البطاطا المقلية.">Morceaux de poulet croustillants servis avec une grande portion de frites.</p><div class="p">700 <small data-ar="دج">DA</small></div></div>
+</div>
+<div style="height:40px"></div>
+</div></section>
+<section id="lieu"><div class="wrap manifest">
+<div><h2 data-ar="لا مفارش. لا قائمة طويلة.">Pas de nappe. Pas de carte à rallonge.</h2></div>
+<div>
+<p data-ar="كبرنا مع ساندويتش يُؤكل على الرصيف عند خروجنا من الثانوية. هنا، نحافظ على ذلك.">On a grandi avec le sandwich mangé sur le trottoir à la sortie du lycée. Ici, on garde ça.</p>
+<p data-ar="أربعة أطباق، صفيحة واحدة، وقلاية واحدة، وفرن، وطاولة. كل وصفة تأتي من مطبخ عائلي، ونحافظ عليها كما هي.">Quatre plats, une plaque, une friteuse, un four, un comptoir. Chaque recette vient d’une cuisine de famille, et on la garde telle quelle.</p>
+<p data-ar="إذا انتظرت، فذلك لأنّ الأكل ما زال على النار.">Si tu attends, c’est que c’est en train de cuire.</p>
+</div>
+</div></section>
+
+<!-- ═══════════════════════════════════════════════════════════════════════
+     ✏️ NUMÉRO DU RESTAURANT — UN SEUL ENDROIT À MODIFIER
+     Version démo : aucun numéro n'est enregistré dans la page. Les boutons
+     « Appeler » et « WhatsApp » restent visibles mais désactivés, avec la
+     mention « Bientôt disponible » (traduite en arabe).
+
+     Pour activer les DEUX boutons : écrire le numéro réel dans le bloc
+     « ✏️ CONFIGURATION » juste après cette section, entre les guillemets,
+     indicatif + numéro, sans « + », sans espaces ni tirets :
+        var SFDZ_PHONE="213555123456";
+     Les liens tel: et wa.me sont alors générés automatiquement.
+     ═══════════════════════════════════════════════════════════════════════ -->
+<section id="infos"><div class="wrap info">
+<!-- ✏️ HORAIRES — une ligne .t par plage -->
+<div><h3 data-ar="أوقات العمل">Horaires</h3>
+<div class="t"><span data-ar="الأحد – الخميس">Dim – Jeu</span><span dir="ltr" data-ar="11:00 – 00:00">11h – 00h</span></div>
+<div class="t"><span data-ar="الجمعة – السبت">Ven – Sam</span><span dir="ltr" data-ar="12:00 – 02:00">12h – 02h</span></div></div>
+<!-- ✏️ ADRESSE -->
+<div><h3 data-ar="العنوان">Adresse</h3><p data-ar="الجزائر العاصمة، الجزائر">Alger, Algérie</p></div>
+<div><h3 data-ar="اطلب">Commander</h3><p data-ar="عبر الهاتف، واتساب، أو في المكان.">Par téléphone, WhatsApp ou sur place.</p>
+<div class="actions">
+<!-- ✏️ Boutons désactivés (démo) : le numéro se règle dans le bloc CONFIGURATION ci-dessous -->
+<a class="btn" role="link" aria-disabled="true" data-tel data-ar="اتصل">Appeler</a>
+<a class="btn alt" role="link" aria-disabled="true" data-wa data-ar="واتساب">WhatsApp</a>
+</div>
+<p class="todo" data-ar="قريباً">Bientôt disponible</p>
+</div></div></section>
+<!-- ═══════════════════════════════════════════════════════════════════════
+     ✏️ CONFIGURATION — NUMÉRO DU RESTAURANT (un seul endroit)
+     Laisser "" pour la version démo : les boutons restent désactivés.
+     Sinon : indicatif + numéro, sans « + », sans espaces ni tirets.
+     ═══════════════════════════════════════════════════════════════════════ -->
+<script>
+var SFDZ_PHONE="";
+(function(){
+if(!/^\d{8,15}$/.test(SFDZ_PHONE))return;
+var t=document.querySelector('.actions [data-tel]'),w=document.querySelector('.actions [data-wa]'),n=document.querySelector('.todo');
+if(t){t.setAttribute('href','tel:+'+SFDZ_PHONE);t.removeAttribute('aria-disabled')}
+if(w){w.setAttribute('href','https://wa.me/'+SFDZ_PHONE+'?text=Salam%2C%20je%20veux%20commander%20chez%20Street%20Food%20DZ.');w.setAttribute('target','_blank');w.setAttribute('rel','noopener');w.removeAttribute('aria-disabled')}
+if(n){n.hidden=true}
+})();
+</script>
+</main>
+<!-- ✏️ NOM + mention du bas de page -->
+<footer><div class="wrap"><div class="big" aria-hidden="true">Street Food DZ</div>
+<div class="small"><span>© 2026 Street Food DZ</span><span data-ar="صناعة يدوية، في الجزائر العاصمة">Fait main, à Alger</span></div></div></footer>
+<script>
+(function(){
+var KEY='sfdz-lang';
+var nodes=[].slice.call(document.querySelectorAll('[data-ar]'));
+var fr=nodes.map(function(el){return el.textContent});
+var meta={
+ fr:{title:'Street Food DZ — Street food algérienne à Alger',
+     desc:'Burger grillé, pizza au fromage, tacos épicé, poulet frit : le menu de Street Food DZ à Alger. Prix, horaires et contact.',
+     nav:'Navigation',ring:'Anneau 3D Street Food DZ',lang:'Langue'},
+ ar:{title:'Street Food DZ — مأكولات شعبية جزائرية بالجزائر العاصمة',
+     desc:'برغر مشوي، بيتزا بالجبن، تاكوس حار، دجاج مقلي: قائمة Street Food DZ في الجزائر العاصمة. الأسعار وأوقات العمل والتواصل.',
+     nav:'التنقل',ring:'حلقة ثلاثية الأبعاد Street Food DZ',lang:'اللغة'}
+};
+var titleEl=document.querySelector('title');
+var descEl=document.querySelector('meta[name="description"]');
+var ogTitle=document.querySelector('meta[property="og:title"]');
+var ogDesc=document.querySelector('meta[property="og:description"]');
+var twTitle=document.querySelector('meta[name="twitter:title"]');
+var twDesc=document.querySelector('meta[name="twitter:description"]');
+var navEl=document.querySelector('nav');
+var ringEl=document.querySelector('section[aria-label]');
+var langEl=document.querySelector('.lang');
+var btns=[].slice.call(document.querySelectorAll('.lang-btn'));
+function apply(l){
+ var ar=l==='ar';
+ document.documentElement.lang=ar?'ar':'fr';
+ document.documentElement.dir=ar?'rtl':'ltr';
+ nodes.forEach(function(el,i){el.textContent=ar?el.getAttribute('data-ar'):fr[i]});
+ titleEl.textContent=meta[l].title;
+ descEl.setAttribute('content',meta[l].desc);
+ if(ogTitle)ogTitle.setAttribute('content',meta[l].title);
+ if(ogDesc)ogDesc.setAttribute('content',meta[l].desc);
+ if(twTitle)twTitle.setAttribute('content',meta[l].title);
+ if(twDesc)twDesc.setAttribute('content',meta[l].desc);
+ navEl.setAttribute('aria-label',meta[l].nav);
+ ringEl.setAttribute('aria-label',meta[l].ring);
+ langEl.setAttribute('aria-label',meta[l].lang);
+ btns.forEach(function(b){var on=b.getAttribute('data-lang')===l;b.classList.toggle('is-on',on);b.setAttribute('aria-pressed',on?'true':'false')});
+ try{localStorage.setItem(KEY,l)}catch(e){}
+}
+btns.forEach(function(b){b.addEventListener('click',function(){apply(b.getAttribute('data-lang'))})});
+var saved='fr';try{saved=localStorage.getItem(KEY)||'fr'}catch(e){}
+apply(saved==='ar'?'ar':'fr');
+})();
+</script>
+<script>
+(function(){
+var stage=document.getElementById('stage'),ring=document.getElementById('ring');
+var words=['Street','Food','DZ','Street','Food','DZ'],n=words.length,panels=[];
+words.forEach(function(w,i){var p=document.createElement('div');p.className='panel '+(i%2?'o':'y');p.textContent=w;ring.appendChild(p);panels.push(p)});
+function layout(){
+var sw=stage.clientWidth,w=Math.max(150,Math.min(340,sw*.52)),h=w*.62,r=(w/2)/Math.tan(Math.PI/n)+6;
+panels.forEach(function(p,i){p.style.width=w+'px';p.style.height=h+'px';p.style.left=(-w/2)+'px';p.style.top=(-h/2)+'px';p.style.fontSize=(w*.34)+'px';p.style.transform='rotateY('+(i*360/n)+'deg) translateZ('+r+'px)'})}
+layout();window.addEventListener('resize',layout);
+var angle=0,vel=.18,drag=false,lx=0,reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+function frame(){if(!drag&&!reduce){vel+=(.18-vel)*.03;angle+=vel}ring.style.transform='rotateY('+angle+'deg)';requestAnimationFrame(frame)}
+stage.addEventListener('pointerdown',function(e){drag=true;lx=e.clientX;stage.classList.add('drag');try{stage.setPointerCapture(e.pointerId)}catch(x){}});
+stage.addEventListener('pointermove',function(e){if(!drag)return;var d=e.clientX-lx;lx=e.clientX;angle+=d*.45;vel=d*.45});
+function up(){drag=false;stage.classList.remove('drag')}
+stage.addEventListener('pointerup',up);stage.addEventListener('pointercancel',up);
+frame();
+})();
+</script>
+</body>
+</html>
